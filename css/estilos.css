@@ -1,0 +1,306 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f3e8ff;
+
+    background-image: url("../imagenes/estrellas.jpg");
+
+    background-size: cover;
+
+    background-attachment: fixed;
+
+    color: #222222;
+
+    margin: 0;
+
+}
+
+header {
+
+    background-color: #340052;
+
+    color: white;
+
+    padding: 20px;
+
+}
+
+nav {
+
+    background-color: #b98cff;
+
+    padding: 10px;
+
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    margin: 5px;
+
+}
+
+nav a:hover {
+
+    color: #340052;
+
+}
+
+main {
+
+    width: 90%;
+
+    margin: auto;
+
+    padding: 20px;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    animation: entradaFluida 0.8s ease-out;
+
+}
+
+.contenido {
+
+    width: 90%;
+
+    margin: auto;
+
+    padding: 20px;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    animation: entradaFluida 0.8s ease-out;
+
+}
+
+h1 {
+
+    margin-bottom: 5px;
+
+}
+
+h2 {
+
+    color: #340052;
+
+}
+
+img {
+
+    border-radius: 10px;
+
+    margin: 10px;
+
+}
+
+.imagen-principal {
+
+    border-radius: 10px;
+
+    margin: 10px;
+
+}
+
+.imagen-galeria {
+
+    border-radius: 10px;
+
+    margin: 10px;
+
+}
+
+.boton {
+
+    background-color: #340052;
+
+    color: white;
+
+    padding: 10px;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+}
+
+.boton:hover {
+
+    background-color: #b98cff;
+
+    color: black;
+
+}
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: white;
+
+}
+
+.tabla-info {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: white;
+
+}
+
+th {
+
+    background-color: #340052;
+
+    color: white;
+
+}
+
+th,
+td {
+
+    padding: 10px;
+
+}
+
+iframe {
+
+    max-width: 100%;
+
+}
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.formulario {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+label {
+
+    margin-top: 10px;
+
+    font-weight: bold;
+
+}
+
+input,
+select,
+textarea {
+
+    padding: 8px;
+
+    border-radius: 5px;
+
+    border: 1px solid #777777;
+
+}
+
+button {
+
+    margin-top: 15px;
+
+    background-color: #340052;
+
+    color: white;
+
+    padding: 10px;
+
+    border: none;
+
+    border-radius: 5px;
+
+}
+
+button:hover {
+
+    background-color: #b98cff;
+
+    color: black;
+
+}
+
+footer {
+
+    background-color: #340052;
+
+    color: white;
+
+    padding: 15px;
+
+    margin-top: 20px;
+
+}
+
+footer a {
+
+    color: #d8b4fe;
+
+}
+
+@keyframes entradaFluida {
+
+    0% {
+
+        opacity: 0;
+
+        transform: translateX(-50px);
+
+    }
+
+    100% {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    nav a {
+
+        display: block;
+
+        margin: 10px;
+
+    }
+
+    main {
+
+        width: 95%;
+
+    }
+
+    .contenido {
+
+        width: 95%;
+
+    }
+
+}

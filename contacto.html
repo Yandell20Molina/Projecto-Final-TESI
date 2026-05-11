@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Contacto </title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <center>
+
+            <h1> Astronomia para Principiantes </h1>
+
+            <h3> Sistema solar, estrellas y observacion amateur </h3>
+
+        </center>
+
+        <nav>
+
+            <center>
+
+                <a href="index.html"> Inicio </a> |
+
+                <a href="sobre.html"> Sobre el tema </a> |
+
+                <a href="sistema.html"> Sistema Solar </a> |
+
+                <a href="observacion.html"> Observacion </a> |
+
+                <a href="galeria.html"> Galeria </a> |
+
+                <a href="contacto.html"> Contacto </a> |
+
+                <a href="creditos.html"> Creditos </a>
+
+            </center>
+
+        </nav>
+
+    </header>
+
+    <main class="contenido">
+
+        <h2> Contacto </h2>
+
+        <p>
+            Complete el formulario para enviar preguntas o comentarios sobre
+            astronomia.
+        </p>
+
+        <form class="formulario" action="mailto:info@astronomiapr.com" method="post" enctype="text/plain">
+
+            <label for="nombre"> Nombre: </label>
+
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo"> Correo electronico: </label>
+
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="asunto"> Asunto: </label>
+
+            <select id="asunto" name="asunto" required>
+
+                <option value=""> Seleccione una opcion </option>
+
+                <option value="informacion"> Informacion </option>
+
+                <option value="pregunta"> Pregunta </option>
+
+                <option value="sugerencia"> Sugerencia </option>
+
+            </select>
+
+            <label for="mensaje"> Mensaje: </label>
+
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+            <button type="submit"> Enviar </button>
+
+        </form>
+
+    </main>
+
+    <footer>
+
+        <center>
+
+            <p> Explorando el universo desde una perspectiva simple y educativa. </p>
+
+            <p>
+                <a href="mailto:info@astronomiapr.com"> info@astronomiapr.com </a>
+            </p>
+
+        </center>
+
+    </footer>
+
+</body>
+
+</html>
